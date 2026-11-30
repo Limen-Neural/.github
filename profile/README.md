@@ -12,18 +12,9 @@ This org is intentionally **small**. Broader experiments, tooling, quantization 
 
 ---
 
-## Maintainer note (pace)
+## How the stack evolves
 
-I am a solo maintainer.
-
-I am currently enrolled at **Western Governors University (WGU)** in **AI Engineering**, and I am investing more time learning and manually reviewing code in:
-
-- **Rust**
-- **Python**
-- **Julia**
-- **C# / .NET**
-
-Issues and PRs of any size are welcome.
+Limen Neural is the reusable spiking neural network stack within my [multi-year research program](https://github.com/rmems). I keep encoding, neuron dynamics, wiring, and interchange in separate libraries so each can be tested and used on its own. I’m a solo maintainer and work on these repos in phases. If you’re deciding what to build on, start with each repo’s README and release notes.
 
 ---
 
