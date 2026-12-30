@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/Limen-Neural/neuromod/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Limen-Neural/neuromod/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/Limen-Neural/neuromod/branch/main/graph/badge.svg)](https://codecov.io/gh/Limen-Neural/neuromod)
+[![CodeFactor grade for the .github repository](https://www.codefactor.io/repository/github/limen-neural/.github/badge)](https://www.codefactor.io/repository/github/limen-neural/.github)
 
 > Encode. Spike. Wire. Stimulate. Deploy.  
 > Modular, hardware-agnostic libraries for spiking neural networks and bio-inspired computation.
